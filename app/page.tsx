@@ -1,69 +1,504 @@
-import Image from "next/image";
+
+"use client";
+
+import { useState } from "react";
+
+const WHATSAPP_NUMBER = "33751758473";
+
+const whatsappLink = (message: string) =>
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+const galleryPhotos = [
+  1, 88, 89, 80, 81, 82, 3, 32, 9, 72, 13,
+  16, 19, 31, 25, 29, 30, 40, 35, 41, 36,
+  68, 70, 71, 73, 83,
+];
+
+const allAvailablePhotos = [
+  1, 2, 3, 4, 5, 6, 7, 8, 10, 12,
+  13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23,
+  25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35,
+  36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46,
+  47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57,
+  58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68,
+  69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79,
+  80, 81, 82, 83, 85, 86, 87, 88, 89,
+];
+
+const albumPhotos = allAvailablePhotos.filter(
+  (number) => !galleryPhotos.includes(number)
+);
 
 export default function Home() {
+  const [showAlbum, setShowAlbum] = useState(false);
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <main className="min-h-screen overflow-hidden bg-[#faf7f1] text-[#3e342d]">
+
+      {/* HERO */}
+      <section
+        id="accueil"
+        className="relative flex min-h-screen items-center overflow-hidden bg-[#302720]"
+      >
+        <img
+          src="/images/cover%20pic%201.jpg"
+          alt="Le Petit Monde des Chatons"
+          className="absolute inset-0 h-full w-full object-contain object-center sm:object-cover"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+
+        <div className="absolute inset-0 bg-gradient-to-r from-[#1b140f]/85 via-[#241b14]/55 to-[#241b14]/10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#241b14]/35 via-transparent to-[#241b14]/40" />
+
+        {/* NAVIGATION */}
+        <header className="absolute left-0 right-0 top-0 z-30 border-b border-white/20 bg-[#241b14]/40 backdrop-blur-sm">
+          <div className="mx-auto flex max-w-[1600px] flex-col items-start gap-4 px-5 py-4 lg:flex-row lg:items-center lg:justify-between lg:gap-5 lg:px-10 lg:py-5 xl:px-14">
+
+            <a href="#accueil" className="flex shrink-0 items-center gap-3">
+              <img
+                src="/images/logo.jpg"
+                alt="Logo Le Petit Monde des Chatons"
+                className="h-14 w-14 rounded-full bg-[#faf7f1] object-contain p-1.5 md:h-16 md:w-16"
+              />
+
+              <span className="max-w-[190px] font-serif text-lg leading-tight text-white md:text-2xl">
+                Le Petit Monde
+                <span className="block">des Chatons</span>
+              </span>
+            </a>
+
+            <nav className="flex w-full flex-nowrap items-center gap-4 overflow-x-auto whitespace-nowrap pb-2 text-xs text-white md:gap-6 md:text-sm lg:w-auto lg:justify-end lg:gap-5 lg:overflow-visible lg:pb-0 xl:gap-7">
+
+              <a
+                href="#accueil"
+                className="shrink-0 border-b border-[#e8c995] pb-2 text-[#f4d9ae]"
+              >
+                Accueil
+              </a>
+
+              <a
+                href="#animaux"
+                className="shrink-0 transition hover:text-[#f4d9ae]"
+              >
+                Nos animaux
+              </a>
+
+              <a
+                href="#album-button"
+                className="shrink-0 transition hover:text-[#f4d9ae]"
+              >
+                Notre album
+              </a>
+
+              <a
+                href="#adoption"
+                className="shrink-0 transition hover:text-[#f4d9ae]"
+              >
+                Adoption
+              </a>
+
+              <a
+                href="#contact"
+                className="shrink-0 rounded-full border-2 border-[#f5d49f] bg-[#f2d09e] px-5 py-3 text-xs font-extrabold tracking-wide text-[#302720] shadow-lg transition hover:-translate-y-0.5 hover:bg-[#ffe6bd] md:px-7 md:text-sm"
+              >
+                CONTACT
+              </a>
+
+            </nav>
+          </div>
+        </header>
+
+        {/* HERO TEXT */}
+        <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-[1600px] items-center px-7 pb-32 pt-64 md:px-12 md:pb-28 md:pt-48 lg:px-16">
+          <div className="max-w-[760px]">
+
+            <p className="mb-7 text-xs font-medium uppercase tracking-[0.25em] text-[#f2d5a9] sm:tracking-[0.35em] md:text-sm">
+              Bienvenue dans notre petit monde
+            </p>
+
+            <h1 className="font-serif text-5xl leading-[1.08] text-white sm:text-6xl md:text-7xl lg:text-[88px]">
+              Une petite place
+              <span className="block">pour beaucoup d'amour.</span>
+            </h1>
+
+            <p className="mt-5 font-serif text-2xl italic text-[#f1d5ad] sm:text-3xl md:text-4xl">
+              Une belle rencontre vous attend.
+            </p>
+
+            <p className="mt-8 max-w-xl text-base leading-8 text-white/90 md:text-lg">
+              Découvrez notre univers de chats et de chiens,
+              de tendresse et de belles rencontres.
+              Prenez le temps de découvrir nos compagnons.
+            </p>
+
+            <div className="mt-10">
+              <a
+                href="#animaux"
+                className="inline-flex items-center gap-4 rounded-full bg-[#f2d09e] px-8 py-4 font-serif text-base text-[#302720] shadow-xl transition duration-300 hover:-translate-y-1 hover:bg-[#ffe0b2] md:px-11 md:py-5 md:text-lg"
+              >
+                Découvrir notre galerie
+                <span className="text-xl">→</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        {/* BOTTOM CATEGORY LINE */}
+        <div className="absolute bottom-10 left-7 z-10 text-white md:bottom-14 md:left-16">
+          <div className="mb-5 flex items-center gap-3">
+            <div className="h-px w-16 bg-white/60" />
+            <span className="text-xl text-[#f2d09e]">♥</span>
+            <div className="h-px w-16 bg-white/60" />
+          </div>
+
+          <p className="text-xs tracking-[0.15em] text-white/90 md:text-sm">
+            Chats <span className="mx-2 text-[#f2d09e]">•</span>
+            Chiens <span className="mx-2 text-[#f2d09e]">•</span>
+            Belles rencontres
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <a
+          href="#introduction"
+          aria-label="Faire défiler vers le bas"
+          className="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-white/90 transition hover:text-[#f2d09e]"
+        >
+          <span className="flex h-10 w-6 items-start justify-center rounded-full border border-white/80 p-1">
+            <span className="h-2 w-0.5 rounded-full bg-white" />
+          </span>
+          <span className="text-lg">↓</span>
+        </a>
+      </section>
+
+      {/* INTRODUCTION */}
+      <section id="introduction" className="px-6 pt-20 pb-6 text-center md:pt-28 md:pb-8">
+        <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#a27c5d]">
+          Notre collection
+        </p>
+
+        <h2 className="mx-auto max-w-3xl font-serif text-3xl leading-tight text-[#514238] md:text-5xl">
+          Chaque animal mérite une belle histoire.
+        </h2>
+
+        <p className="mx-auto mt-7 max-w-2xl text-base leading-8 text-[#827264]">
+          Découvrez notre univers de photographies et prenez le temps
+          d'admirer ces adorables compagnons.
+        </p>
+      </section>
+      {/* NEW PHOTO SECTION */}
+      <section className="bg-[#faf7f1] px-5 py-8 md:px-8 md:py-12">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-12 text-center">
+            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#a27c5d]">
+              Notre univers
+            </p>
+
+            <h2 className="font-serif text-4xl leading-tight text-[#514238] md:text-5xl">
+              Nos adorables compagnons
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {[
+              "40.jpg",
+              "46.jpg",
+              "45.jpg",
+              "49.jpg",
+              "47.jpg",
+              "photo_2026-12-08_08-49-09.jpg",
+              "photo_2026-12-08_08-48-21.jpg",
+              "63.jpg",
+            ].map((photo, index) => (
+              <div
+                key={photo}
+                className="group overflow-hidden bg-[#eee6dc] shadow-md transition duration-500 hover:-translate-y-1 hover:shadow-xl"
+              >
+                <div className="overflow-hidden">
+                  <img
+                    src={`/images/${photo}`}
+                    alt={`Photographie de nos compagnons ${index + 1}`}
+                    loading="lazy"
+                    className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+      {/* MAIN GALLERY AND ALBUM */}
+      <section id="animaux" className="bg-[#eee6dc] px-5 py-24 md:px-8 md:py-32">
+        <div className="mx-auto max-w-7xl">
+
+          <div className="mb-14 text-center">
+            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#a27c5d]">
+              Notre galerie
+            </p>
+
+            <h2 className="font-serif text-4xl leading-tight text-[#514238] md:text-6xl">
+              Découvrez nos compagnons.
+            </h2>
+
+            <p className="mx-auto mt-6 max-w-2xl leading-8 text-[#827264]">
+              Une collection de photographies à découvrir,
+              avec de jolis visages et de belles rencontres.
+            </p>
+          </div>
+
+          {/* MAIN GALLERY */}
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {galleryPhotos.map((number, index) => (
+              <div
+                key={number}
+                className="group overflow-hidden bg-[#faf7f1] shadow-md transition duration-500 hover:-translate-y-1 hover:shadow-xl"
+              >
+                <div className="overflow-hidden">
+                  <img
+                    src={`/images/${number}.jpg`}
+                    alt={`Photographie numéro ${number}`}
+                    loading="lazy"
+                    className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"
+                  />
+                </div>
+
+                <div className="px-5 py-5 text-center">
+                  <p className="mb-4 font-serif text-lg text-[#514238]">
+                    {index === 0 ? "Notre galerie" : "Une belle rencontre"}
+                  </p>
+
+                  <a
+                    href={whatsappLink(
+                      `Bonjour, j'ai découvert la photographie numéro ${number} sur votre site Le Petit Monde des Chatons. Je souhaiterais obtenir davantage de renseignements.`
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block rounded-full border border-[#d9b47e] bg-[#d9b47e] px-6 py-3 text-xs font-bold tracking-wide text-[#302720] transition hover:bg-[#edcc9e]"
+                  >
+                    EN SAVOIR PLUS
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <p className="mt-12 text-center text-xs tracking-[0.2em] text-[#927d6d]">
+            26 PHOTOGRAPHIES · NOTRE GALERIE
+          </p>
+
+          {/* LUXURY ALBUM BUTTON - IMMEDIATELY AFTER GALLERY */}
+          <div id="album-button" className="mt-14 flex justify-center px-3">
+            <button
+              type="button"
+              onClick={() => setShowAlbum(!showAlbum)}
+              aria-expanded={showAlbum}
+              className="group w-full max-w-xl rounded-sm border-2 border-[#c9a66b] bg-[#493326] px-7 py-7 text-center shadow-xl transition duration-300 hover:-translate-y-1 hover:bg-[#5b4030] hover:shadow-2xl"
+            >
+              <span className="block font-serif text-xl font-bold tracking-[0.12em] text-[#f1d8a8] sm:text-2xl">
+                {showAlbum ? "FERMER L'ALBUM" : "DÉCOUVRIR L'ALBUM"}
+              </span>
+
+              <span className="mt-3 block text-sm font-medium tracking-[0.12em] text-[#e6d2b5]">
+                ENTREZ DANS NOTRE UNIVERS ♥
+              </span>
+
+              <span className="mt-4 block text-lg text-[#c9a66b] transition group-hover:translate-y-1">
+                {showAlbum ? "↑" : "↓"}
+              </span>
+            </button>
+          </div>
+
+          {/* REMAINING ALBUM PHOTOS APPEAR UNDER THE BUTTON */}
+          {showAlbum && (
+            <div className="mt-12">
+              <div className="mb-10 text-center">
+                <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-[#a27c5d]">
+                  Notre album
+                </p>
+                <h3 className="font-serif text-3xl text-[#514238] md:text-4xl">
+                  Des petits êtres, un immense amour.
+                </h3>
+                <p className="mt-4 text-sm tracking-[0.15em] text-[#927d6d]">
+                  {albumPhotos.length} PHOTOGRAPHIES À DÉCOUVRIR
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                {albumPhotos.map((number) => (
+                  <div
+                    key={number}
+                    className="group overflow-hidden bg-[#faf7f1] shadow-md"
+                  >
+                    <div className="overflow-hidden">
+                      <img
+                        src={`/images/${number}.jpg`}
+                        alt={`Photographie du pet numéro ${number}`}
+                        loading="lazy"
+                        className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"
+                      />
+                    </div>
+
+                    <div className="px-5 py-5 text-center">
+                      <a
+                        href={whatsappLink(
+                          `Hello, I am interested in the pet shown in photo number ${number} on your Le Petit Monde des Chatons website. Could you please provide me with more information about this pet?`
+                        )}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-block rounded-full border border-[#d9b47e] bg-[#d9b47e] px-5 py-3 text-xs font-bold tracking-wide text-[#302720] transition hover:bg-[#edcc9e]"
+                      >
+                        EN SAVOIR PLUS SUR CET ANIMAL
+                      </a>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {/* SWEET ARTICLE */}
+          <div className="mx-auto mt-20 max-w-3xl text-center">
+            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#a27c5d]">
+              Une histoire de tendresse
+            </p>
+
+            <h3 className="font-serif text-3xl leading-tight text-[#514238] md:text-4xl">
+              Parce que l'amour se cache dans les plus petits regards.
+            </h3>
+
+            <p className="mt-7 leading-9 text-[#827264]">
+              Il suffit parfois d'un regard, d'un petit museau curieux
+              ou d'une douce présence pour illuminer une journée.
+              Nos amis à quatre pattes ont cette merveilleuse façon
+              de remplir nos vies de joie, de tendresse et de souvenirs
+              inoubliables.
+            </p>
+
+            <p className="mt-5 leading-9 text-[#827264]">
+              Derrière chaque photographie se trouve une invitation
+              à découvrir, à échanger et peut-être à faire une belle
+              rencontre. Si l'un de ces adorables compagnons a retenu
+              votre attention, nous serons heureux d'échanger avec vous.
+            </p>
+
+            <a
+              href={whatsappLink(
+                "Bonjour, j'ai découvert votre album sur votre site Le Petit Monde des Chatons. Je souhaiterais obtenir davantage de renseignements. Pouvez-vous m'aider ?"
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-9 inline-block rounded-full bg-[#79563f] px-9 py-5 text-sm font-semibold tracking-wide text-white shadow-lg transition hover:-translate-y-1 hover:bg-[#5c4030]"
+            >
+              LEARN MORE
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      {/* ADOPTION */}
+      <section className="bg-[#514238] px-6 py-24 text-[#faf7f1] md:py-28" id="adoption">
+        <div className="mx-auto max-w-6xl">
+
+          <div className="mb-16 text-center">
+            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#d2b99e]">
+              Votre prochaine rencontre
+            </p>
+
+            <h2 className="font-serif text-4xl md:text-5xl">
+              L'adoption commence ici.
+            </h2>
+
+            <p className="mx-auto mt-6 max-w-2xl leading-8 text-[#e2d4c7]">
+              Vous souhaitez obtenir des informations sur un animal ?
+              Contactez-nous pour échanger sur votre projet.
+            </p>
+          </div>
+
+          <div className="grid gap-10 text-center md:grid-cols-3">
+            <div className="border-t border-[#9b8069] px-5 pt-8">
+              <span className="font-serif text-4xl text-[#d2b99e]">01</span>
+              <h3 className="mb-3 mt-5 font-serif text-2xl">Découvrez</h3>
+              <p className="leading-7 text-[#e2d4c7]">
+                Explorez notre collection de photographies.
+              </p>
+            </div>
+
+            <div className="border-t border-[#9b8069] px-5 pt-8">
+              <span className="font-serif text-4xl text-[#d2b99e]">02</span>
+              <h3 className="mb-3 mt-5 font-serif text-2xl">Échangez</h3>
+              <p className="leading-7 text-[#e2d4c7]">
+                Posez vos questions sur l'animal qui vous intéresse.
+              </p>
+            </div>
+
+            <div className="border-t border-[#9b8069] px-5 pt-8">
+              <span className="font-serif text-4xl text-[#d2b99e]">03</span>
+              <h3 className="mb-3 mt-5 font-serif text-2xl">Préparez-vous</h3>
+              <p className="leading-7 text-[#e2d4c7]">
+                Discutez avec nous des prochaines étapes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CONTACT */}
+      <section id="contact" className="bg-[#eee6dc] px-6 py-24 text-center md:py-28">
+        <div className="mx-auto max-w-3xl">
+
+          <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#a27c5d]">
+            Restons en contact
+          </p>
+
+          <h2 className="font-serif text-4xl leading-tight text-[#514238] md:text-5xl">
+            Une question ? Parlons-en.
+          </h2>
+
+          <p className="mx-auto mb-10 mt-6 max-w-xl leading-8 text-[#827264]">
+            Pour toute demande de renseignements, contactez-nous
+            directement sur WhatsApp.
+          </p>
+
+          <a
+            href={whatsappLink("Bonjour, je souhaite obtenir des renseignements sur une adoption.")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block rounded-full border-2 border-[#f0c98f] bg-[#d9b47e] px-9 py-5 text-sm font-bold tracking-wide text-[#302720] shadow-lg transition hover:-translate-y-1 hover:bg-[#edcc9e]"
+          >
+            CONTACTER SUR WHATSAPP
+          </a>
+
+          <p className="mt-7 text-sm tracking-widest text-[#927d6d]">
+            +33 7 51 75 84 73
+          </p>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="bg-[#302720] px-6 py-12 text-center text-[#f5eadd]">
+        <a href="#accueil" className="flex flex-col items-center">
+          <img
+            src="/images/logo.jpg"
+            alt="Logo Le Petit Monde des Chatons"
+            className="mb-4 h-20 w-20 rounded-full bg-[#faf7f1] object-contain p-1"
+          />
+
+          <span className="font-serif text-2xl">
+            Le Petit Monde des Chatons
+          </span>
+        </a>
+
+        <p className="mt-4 text-xs tracking-[0.2em] text-[#c5ad98]">
+          CHATS · CHIENS · BELLES RENCONTRES
+        </p>
+
+        <div className="mx-auto my-7 h-px w-16 bg-[#8c715b]" />
+
+        <p className="text-xs text-[#c5ad98]">
+          © 2026 Le Petit Monde des Chatons. Tous droits réservés.
+        </p>
+      </footer>
+
+    </main>
   );
 }
