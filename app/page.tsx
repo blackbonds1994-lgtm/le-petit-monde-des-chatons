@@ -49,56 +49,61 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-r from-[#1b140f]/85 via-[#241b14]/55 to-[#241b14]/10" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#241b14]/35 via-transparent to-[#241b14]/40" />
 
-        {/* NAVIGATION */}
-        <header className="absolute left-0 right-0 top-0 z-30 border-b border-white/20 bg-[#241b14]/40 backdrop-blur-sm">
-          <div className="mx-auto flex max-w-[1600px] flex-col items-start gap-4 px-5 py-4 lg:flex-row lg:items-center lg:justify-between lg:gap-5 lg:px-10 lg:py-5 xl:px-14">
+                {/* NAVIGATION */}
+        <header className="absolute left-0 right-0 top-0 z-30 border-b border-white/20 bg-[#241b14]/60 backdrop-blur-sm">
+          <div className="mx-auto flex w-full max-w-[1600px] flex-row items-center justify-between gap-3 px-4 py-3 sm:px-5 lg:gap-5 lg:px-10 lg:py-5 xl:px-14">
 
-            <a href="#accueil" className="flex shrink-0 items-center gap-3">
+            {/* LOGO AND BUSINESS NAME */}
+            <a
+              href="#accueil"
+              className="flex min-w-0 shrink items-center gap-2 sm:gap-3"
+            >
               <img
                 src="/images/logo.jpg"
                 alt="Logo Le Petit Monde des Chatons"
-                className="h-14 w-14 rounded-full bg-[#faf7f1] object-contain p-1.5 md:h-16 md:w-16"
+                className="h-11 w-11 shrink-0 rounded-full bg-[#faf7f1] object-contain p-1.5 sm:h-14 sm:w-14 md:h-16 md:w-16"
               />
 
-              <span className="max-w-[190px] font-serif text-lg leading-tight text-white md:text-2xl">
+              <span className="max-w-[155px] truncate font-serif text-sm leading-tight text-white sm:max-w-[190px] sm:text-lg md:text-2xl">
                 Le Petit Monde
                 <span className="block">des Chatons</span>
               </span>
             </a>
 
-            <nav className="flex w-full flex-nowrap items-center gap-4 overflow-x-auto whitespace-nowrap pb-2 text-xs text-white md:gap-6 md:text-sm lg:w-auto lg:justify-end lg:gap-5 lg:overflow-visible lg:pb-0 xl:gap-7">
+            {/* NAVIGATION LINKS AND CONTACT BUTTON */}
+            <nav className="flex shrink-0 items-center gap-2 whitespace-nowrap text-xs text-white sm:gap-3 lg:gap-5 lg:text-sm xl:gap-7">
 
               <a
                 href="#accueil"
-                className="shrink-0 border-b border-[#e8c995] pb-2 text-[#f4d9ae]"
+                className="hidden shrink-0 border-b border-[#e8c995] pb-2 text-[#f4d9ae] lg:inline-flex"
               >
                 Accueil
               </a>
 
               <a
                 href="#animaux"
-                className="shrink-0 transition hover:text-[#f4d9ae]"
+                className="hidden shrink-0 transition hover:text-[#f4d9ae] lg:inline-flex"
               >
                 Nos animaux
               </a>
 
               <a
                 href="#album-button"
-                className="shrink-0 transition hover:text-[#f4d9ae]"
+                className="hidden shrink-0 transition hover:text-[#f4d9ae] lg:inline-flex"
               >
                 Notre album
               </a>
 
               <a
                 href="#adoption"
-                className="shrink-0 transition hover:text-[#f4d9ae]"
+                className="hidden shrink-0 transition hover:text-[#f4d9ae] lg:inline-flex"
               >
                 Adoption
               </a>
 
               <a
                 href="#contact"
-                className="shrink-0 rounded-full border-2 border-[#f5d49f] bg-[#f2d09e] px-5 py-3 text-xs font-extrabold tracking-wide text-[#302720] shadow-lg transition hover:-translate-y-0.5 hover:bg-[#ffe6bd] md:px-7 md:text-sm"
+                className="shrink-0 rounded-full border-2 border-[#f5d49f] bg-[#f2d09e] px-4 py-2.5 text-[11px] font-extrabold tracking-wide text-[#302720] shadow-lg transition hover:-translate-y-0.5 hover:bg-[#ffe6bd] sm:px-5 sm:py-3 sm:text-xs lg:px-7 lg:text-sm"
               >
                 CONTACT
               </a>
@@ -106,7 +111,6 @@ export default function Home() {
             </nav>
           </div>
         </header>
-
         {/* HERO TEXT */}
         <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-[1600px] items-center px-7 pb-32 pt-64 md:px-12 md:pb-28 md:pt-48 lg:px-16">
           <div className="max-w-[760px]">
