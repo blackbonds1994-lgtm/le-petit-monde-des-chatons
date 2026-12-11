@@ -43,7 +43,7 @@ export default function Home() {
         <img
           src="/images/cover%20pic%201.jpg"
           alt="Le Petit Monde des Chatons"
-          className="absolute inset-0 h-full w-full object-contain object-center sm:object-cover"
+          className="absolute inset-0 h-full w-full object-cover object-center"
         />
 
         <div className="absolute inset-0 bg-gradient-to-r from-[#1b140f]/60 via-[#241b14]/30 to-[#241b14]/5" />
