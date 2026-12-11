@@ -46,7 +46,7 @@ export default function Home() {
           className="absolute inset-0 h-full w-full object-contain object-center sm:object-cover"
         />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-[#1b140f]/85 via-[#241b14]/55 to-[#241b14]/10" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#1b140f]/60 via-[#241b14]/30 to-[#241b14]/5" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#241b14]/35 via-transparent to-[#241b14]/40" />
 
                 {/* NAVIGATION */}
