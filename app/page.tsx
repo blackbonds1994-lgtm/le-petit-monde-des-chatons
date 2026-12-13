@@ -1,4 +1,5 @@
 
+
 "use client";
 
 import { useState } from "react";
@@ -31,6 +32,7 @@ const albumPhotos = allAvailablePhotos.filter(
 
 export default function Home() {
   const [showAlbum, setShowAlbum] = useState(false);
+const [showMobileMenu, setShowMobileMenu] = useState(false);
 
   return (
     <main className="min-h-screen overflow-hidden bg-[#faf7f1] text-[#3e342d]">
@@ -50,69 +52,94 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-t from-[#241b14]/35 via-transparent to-[#241b14]/40" />
 
                 {/* NAVIGATION */}
-        <header className="absolute left-0 right-0 top-0 z-30 border-b border-white/20 bg-[#241b14]/60 backdrop-blur-sm">
-          <div className="mx-auto flex w-full max-w-[1600px] flex-row items-center justify-between gap-3 px-4 py-3 sm:px-5 lg:gap-5 lg:px-10 lg:py-5 xl:px-14">
+        
+<header className="absolute left-0 right-0 top-0 z-30 border-b border-white/20 bg-[#241b14]/60 backdrop-blur-sm">
+  <div className="mx-auto flex w-full max-w-[1600px] flex-row items-center justify-between gap-3 px-4 py-3 sm:px-5 lg:gap-5 lg:px-10 lg:py-5 xl:px-14">
 
-            {/* LOGO AND BUSINESS NAME */}
-            <a
-              href="#accueil"
-              className="flex min-w-0 shrink items-center gap-2 sm:gap-3"
-            >
-              <img
-                src="/images/logo.jpg"
-                alt="Logo Le Petit Monde des Chatons"
-                className="h-11 w-11 shrink-0 rounded-full bg-[#faf7f1] object-contain p-1.5 sm:h-14 sm:w-14 md:h-16 md:w-16"
-              />
+    {/* LOGO AND BUSINESS NAME */}
+    <a
+      href="#accueil"
+      className="flex min-w-0 shrink items-center gap-2 sm:gap-3"
+    >
+      <img
+        src="/images/logo.jpg"
+        alt="Logo Le Petit Monde des Chatons"
+        className="h-11 w-11 shrink-0 rounded-full bg-[#faf7f1] object-contain p-1.5 sm:h-14 sm:w-14 md:h-16 md:w-16"
+      />
 
-              <span className="max-w-[155px] truncate font-serif text-sm leading-tight text-white sm:max-w-[190px] sm:text-lg md:text-2xl">
-                Le Petit Monde
-                <span className="block">des Chatons</span>
-              </span>
-            </a>
+      <span className="max-w-[155px] truncate font-serif text-sm leading-tight text-white sm:max-w-[190px] sm:text-lg md:text-2xl">
+        Le Petit Monde
+        <span className="block">des Chatons</span>
+      </span>
+    </a>
 
-            {/* NAVIGATION LINKS AND CONTACT BUTTON */}
-            <nav className="flex shrink-0 items-center gap-2 whitespace-nowrap text-xs text-white sm:gap-3 lg:gap-5 lg:text-sm xl:gap-7">
+    {/* NAVIGATION LINKS AND CONTACT BUTTON */}
+    <nav className="flex shrink-0 items-center gap-2 whitespace-nowrap text-xs text-white sm:gap-3 lg:gap-5 lg:text-sm xl:gap-7">
 
-              <a
-                href="#accueil"
-                className="hidden shrink-0 border-b border-[#e8c995] pb-2 text-[#f4d9ae] lg:inline-flex"
-              >
-                Accueil
-              </a>
+      <a href="#accueil" className="hidden shrink-0 border-b border-[#e8c995] pb-2 text-[#f4d9ae] lg:inline-flex">
+        Accueil
+      </a>
 
-              <a
-                href="#animaux"
-                className="hidden shrink-0 transition hover:text-[#f4d9ae] lg:inline-flex"
-              >
-                Nos animaux
-              </a>
+      <a href="#animaux" className="hidden shrink-0 transition hover:text-[#f4d9ae] lg:inline-flex">
+        Nos animaux
+      </a>
 
-              <a
-                href="#album-button"
-                className="hidden shrink-0 transition hover:text-[#f4d9ae] lg:inline-flex"
-              >
-                Notre album
-              </a>
+      <a href="#album-button" className="hidden shrink-0 transition hover:text-[#f4d9ae] lg:inline-flex">
+        Notre album
+      </a>
 
-              <a
-                href="#adoption"
-                className="hidden shrink-0 transition hover:text-[#f4d9ae] lg:inline-flex"
-              >
-                Adoption
-              </a>
+      <a href="#adoption" className="hidden shrink-0 transition hover:text-[#f4d9ae] lg:inline-flex">
+        Adoption
+      </a>
 
-              <a
-                href="#contact"
-                className="shrink-0 rounded-full border-2 border-[#f5d49f] bg-[#f2d09e] px-4 py-2.5 text-[11px] font-extrabold tracking-wide text-[#302720] shadow-lg transition hover:-translate-y-0.5 hover:bg-[#ffe6bd] sm:px-5 sm:py-3 sm:text-xs lg:px-7 lg:text-sm"
-              >
-                CONTACT
-              </a>
+      <a
+        href="#contact"
+        className="shrink-0 rounded-full border-2 border-[#f5d49f] bg-[#f2d09e] px-4 py-2.5 text-[11px] font-extrabold tracking-wide text-[#302720] shadow-lg transition hover:-translate-y-0.5 hover:bg-[#ffe6bd] sm:px-5 sm:py-3 sm:text-xs lg:px-7 lg:text-sm"
+      >
+        CONTACT
+      </a>
 
-            </nav>
-          </div>
-        </header>
+      {/* MOBILE MENU BUTTON */}
+      <button
+        type="button"
+        onClick={() => setShowMobileMenu(!showMobileMenu)}
+        aria-label={showMobileMenu ? "Fermer le menu" : "Ouvrir le menu"}
+        aria-expanded={showMobileMenu}
+        aria-controls="mobile-navigation"
+        className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-[#f5d49f] text-xl text-[#f5d49f] transition hover:bg-white/10 lg:hidden"
+      >
+        {showMobileMenu ? "✕" : "☰"}
+      </button>
+
+    </nav>
+  </div>
+
+  {/* MOBILE NAVIGATION DROPDOWN */}
+  {showMobileMenu && (
+    <div
+      id="mobile-navigation"
+      className="absolute left-0 right-0 top-full border-t border-white/20 bg-[#302720] px-6 py-5 shadow-xl lg:hidden"
+    >
+      <nav className="flex flex-col gap-5 text-sm text-white">
+        <a href="#accueil" onClick={() => setShowMobileMenu(false)} className="transition hover:text-[#f4d9ae]">
+          Accueil
+        </a>
+        <a href="#animaux" onClick={() => setShowMobileMenu(false)} className="transition hover:text-[#f4d9ae]">
+          Nos animaux
+        </a>
+        <a href="#album-button" onClick={() => setShowMobileMenu(false)} className="transition hover:text-[#f4d9ae]">
+          Notre album
+        </a>
+        <a href="#adoption" onClick={() => setShowMobileMenu(false)} className="transition hover:text-[#f4d9ae]">
+          Adoption
+        </a>
+      </nav>
+    </div>
+  )}
+</header>
+
         {/* HERO TEXT */}
-        <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-[1600px] items-center px-7 pb-32 pt-64 md:px-12 md:pb-28 md:pt-48 lg:px-16">
+        <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-[1600px] items-center px-6 pb-20 pt-36 md:px-12 md:pb-28 md:pt-48 lg:px-16">
           <div className="max-w-[760px]">
 
             <p className="mb-7 text-xs font-medium uppercase tracking-[0.25em] text-[#f2d5a9] sm:tracking-[0.35em] md:text-sm">
@@ -134,16 +161,6 @@ export default function Home() {
               Prenez le temps de découvrir nos compagnons.
             </p>
 
-            <div className="mt-10">
-              <a
-                href="#animaux"
-                className="inline-flex items-center gap-4 rounded-full bg-[#f2d09e] px-8 py-4 font-serif text-base text-[#302720] shadow-xl transition duration-300 hover:-translate-y-1 hover:bg-[#ffe0b2] md:px-11 md:py-5 md:text-lg"
-              >
-                Découvrir notre galerie
-                <span className="text-xl">→</span>
-              </a>
-            </div>
-
           </div>
         </div>
 
@@ -161,19 +178,16 @@ export default function Home() {
             Belles rencontres
           </p>
         </div>
-
-        <a
-          href="#introduction"
-          aria-label="Faire défiler vers le bas"
-          className="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-white/90 transition hover:text-[#f2d09e]"
-        >
-          <span className="flex h-10 w-6 items-start justify-center rounded-full border border-white/80 p-1">
-            <span className="h-2 w-0.5 rounded-full bg-white" />
-          </span>
-          <span className="text-lg">↓</span>
-        </a>
       </section>
-
+<div className="flex justify-center bg-[#faf7f1] px-6 py-8">
+  <a
+    href="#animaux"
+    className="inline-flex items-center gap-4 rounded-full bg-[#f2d09e] px-8 py-4 font-serif text-base text-[#302720] shadow-xl transition duration-300 hover:-translate-y-1 hover:bg-[#ffe0b2] md:px-11 md:py-5 md:text-lg"
+  >
+    Découvrir notre galerie
+    <span className="text-xl">→</span>
+  </a>
+</div>
       {/* INTRODUCTION */}
       <section id="introduction" className="px-6 pt-20 pb-6 text-center md:pt-28 md:pb-8">
         <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#a27c5d]">
@@ -189,6 +203,9 @@ export default function Home() {
           d'admirer ces adorables compagnons.
         </p>
       </section>
+
+
+
       {/* NEW PHOTO SECTION */}
       <section className="bg-[#faf7f1] px-5 py-8 md:px-8 md:py-12">
         <div className="mx-auto max-w-7xl">
