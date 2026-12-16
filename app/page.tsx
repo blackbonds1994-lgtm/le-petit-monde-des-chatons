@@ -147,19 +147,21 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
             </p>
 
             <h1 className="font-serif text-5xl leading-[1.08] text-white sm:text-6xl md:text-7xl lg:text-[88px]">
-              Une petite place
-              <span className="block">pour beaucoup d'amour.</span>
-            </h1>
+  Adoption de chats
+  <span className="block">et de chiens.</span>
+</h1>
 
-            <p className="mt-5 font-serif text-2xl italic text-[#f1d5ad] sm:text-3xl md:text-4xl">
-              Une belle rencontre vous attend.
-            </p>
 
-            <p className="mt-8 max-w-xl text-base leading-8 text-white/90 md:text-lg">
-              Découvrez notre univers de chats et de chiens,
-              de tendresse et de belles rencontres.
-              Prenez le temps de découvrir nos compagnons.
-            </p>
+<p className="mt-5 font-serif text-2xl italic text-[#f1d5ad] sm:text-3xl md:text-4xl">
+  Des chats et des chiens attendent leur famille.
+</p>
+
+
+<p className="mt-8 max-w-xl text-base leading-8 text-white/90 md:text-lg">
+  Découvrez nos chats et nos chiens à adopter.
+  Apprenez à connaître nos compagnons et contactez-nous
+  pour obtenir des renseignements sur une adoption.
+</p>
 
           </div>
         </div>
@@ -199,9 +201,10 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
         </h2>
 
         <p className="mx-auto mt-7 max-w-2xl text-base leading-8 text-[#827264]">
-          Découvrez notre univers de photographies et prenez le temps
-          d'admirer ces adorables compagnons.
-        </p>
+  Découvrez nos chats et nos chiens à adopter, leurs photographies
+  et leurs histoires. Prenez le temps de faire connaissance avec
+  ces compagnons qui attendent une famille aimante.
+</p>
       </section>
 
 
@@ -276,7 +279,7 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
                 <div className="overflow-hidden">
                   <img
                     src={`/images/${number}.jpg`}
-                    alt={`Photographie numéro ${number}`}
+                    alt={`Photo d'un chat ou d'un chien – galerie d'adoption ${number}`}
                     loading="lazy"
                     className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"
                   />
@@ -377,22 +380,27 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
           )}
 
           {/* SWEET ARTICLE */}
-          <div className="mx-auto mt-20 max-w-3xl text-center">
-            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#a27c5d]">
-              Une histoire de tendresse
-            </p>
+         
+<div className="mx-auto mt-20 max-w-3xl text-center">
+  <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#a27c5d]">
+    Adoption de chats et de chiens
+  </p>
 
-            <h3 className="font-serif text-3xl leading-tight text-[#514238] md:text-4xl">
-              Parce que l'amour se cache dans les plus petits regards.
-            </h3>
+  <h3 className="font-serif text-3xl leading-tight text-[#514238] md:text-4xl">
+    Offrez un foyer aimant à un compagnon qui attend sa famille.
+  </h3>
 
-            <p className="mt-7 leading-9 text-[#827264]">
-              Il suffit parfois d'un regard, d'un petit museau curieux
-              ou d'une douce présence pour illuminer une journée.
-              Nos amis à quatre pattes ont cette merveilleuse façon
-              de remplir nos vies de joie, de tendresse et de souvenirs
-              inoubliables.
-            </p>
+
+            
+<p className="mt-7 leading-9 text-[#827264]">
+  Adopter un chat ou un chien, c'est accueillir un nouveau membre
+  dans sa famille et lui offrir amour, sécurité et attention.
+  Découvrez nos compagnons, apprenez à connaître leur histoire
+  et contactez-nous pour obtenir des informations sur les démarches
+  d'adoption. Chaque adoption est une belle rencontre qui mérite
+  du temps, de la réflexion et un engagement responsable.
+</p>
+
 
             <p className="mt-5 leading-9 text-[#827264]">
               Derrière chaque photographie se trouve une invitation
@@ -409,7 +417,7 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
               rel="noopener noreferrer"
               className="mt-9 inline-block rounded-full bg-[#79563f] px-9 py-5 text-sm font-semibold tracking-wide text-white shadow-lg transition hover:-translate-y-1 hover:bg-[#5c4030]"
             >
-              LEARN MORE
+              EN SAVOIR PLUS
             </a>
           </div>
 
@@ -430,17 +438,20 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
             </h2>
 
             <p className="mx-auto mt-6 max-w-2xl leading-8 text-[#e2d4c7]">
-              Vous souhaitez obtenir des informations sur un animal ?
-              Contactez-nous pour échanger sur votre projet.
-            </p>
-          </div>
+  Vous souhaitez adopter un chat ou un chien ?
+  Découvrez nos compagnons et contactez-nous pour obtenir
+  des renseignements sur leur histoire, leurs besoins
+  et les démarches à suivre pour une adoption responsable.
+</p>
 
-          <div className="grid gap-10 text-center md:grid-cols-3">
+</div>
+
+<div className="grid gap-10 text-center md:grid-cols-3">
             <div className="border-t border-[#9b8069] px-5 pt-8">
               <span className="font-serif text-4xl text-[#d2b99e]">01</span>
               <h3 className="mb-3 mt-5 font-serif text-2xl">Découvrez</h3>
               <p className="leading-7 text-[#e2d4c7]">
-                Explorez notre collection de photographies.
+                Découvrez nos photos de chats et de chiens et faites connaissance avec nos compagnons.
               </p>
             </div>
 
@@ -455,9 +466,12 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
             <div className="border-t border-[#9b8069] px-5 pt-8">
               <span className="font-serif text-4xl text-[#d2b99e]">03</span>
               <h3 className="mb-3 mt-5 font-serif text-2xl">Préparez-vous</h3>
-              <p className="leading-7 text-[#e2d4c7]">
-                Discutez avec nous des prochaines étapes.
-              </p>
+             
+<p className="leading-7 text-[#e2d4c7]">
+  Échangez avec nous sur les besoins de l'animal et les étapes
+  à prévoir pour préparer son arrivée dans votre foyer.
+</p>
+
             </div>
           </div>
         </div>
@@ -472,13 +486,14 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
           </p>
 
           <h2 className="font-serif text-4xl leading-tight text-[#514238] md:text-5xl">
-            Une question ? Parlons-en.
+            Un projet d'adoption ? Contactez-nous.
           </h2>
 
           <p className="mx-auto mb-10 mt-6 max-w-xl leading-8 text-[#827264]">
-            Pour toute demande de renseignements, contactez-nous
-            directement sur WhatsApp.
-          </p>
+  Vous avez un coup de cœur pour l'un de nos chats ou chiens ?
+  Écrivez-nous sur WhatsApp pour poser vos questions et
+  obtenir des informations sur les démarches d'adoption.
+</p>
 
           <a
             href={whatsappLink("Bonjour, je souhaite obtenir des renseignements sur une adoption.")}
