@@ -19,8 +19,7 @@ export const metadata: Metadata = {
   title: "Adoption de Chats et de Chiens | Le Petit Monde des Chatons",
 
 description:
-  "Le Petit Monde des Chatons est un site dédié à l'adoption de chats et de chiens. Découvrez nos animaux, consultez leurs photos et contactez-nous pour toute demande d'adoption.",
-
+  "Le Petit Monde des Chatons est une initiative dédiée à l'adoption de chats et de chiens recueillis dans différentes régions de France. Découvrez leurs photos, leurs histoires et contactez-nous pour toute demande d'adoption.",
 verification: {
   google: "x57yr8xBwndmOC8HGnTT7VULI1q-IaymbGNmDBcHguo",
 },
@@ -53,8 +52,7 @@ twitter: {
 },
 
 };
-
-
+  
 const websiteJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -64,13 +62,19 @@ const websiteJsonLd = {
       "name": "Le Petit Monde des Chatons",
       "url": "https://lepetitmondedeschatschiens.com/",
       "description":
-        "Une initiative dédiée à l'adoption responsable des chats et des chiens, favorisant les rencontres entre les animaux et leurs futures familles.",
+        "Une initiative française dédiée à l'adoption responsable de chats et de chiens recueillis dans différentes régions de France. Elle met en relation les animaux et leurs futures familles.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "France"
+      },
       "knowsAbout": [
         "Adoption de chats",
         "Adoption de chiens",
-        "Adoption responsable des animaux"
+        "Adoption responsable des animaux",
+        "Animaux recueillis dans différentes régions de France"
       ]
     },
+
     {
       "@type": "WebSite",
       "@id": "https://lepetitmondedeschatschiens.com/#website",

@@ -156,13 +156,11 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
   Des chats et des chiens attendent leur famille.
 </p>
 
-
 <p className="mt-8 max-w-xl text-base leading-8 text-white/90 md:text-lg">
-  Découvrez nos chats et nos chiens à adopter.
+  Découvrez nos chats et nos chiens à adopter, recueillis dans différentes régions de France.
   Apprenez à connaître nos compagnons et contactez-nous
   pour obtenir des renseignements sur une adoption.
 </p>
-
           </div>
         </div>
 
@@ -201,9 +199,8 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
         </h2>
 
         <p className="mx-auto mt-7 max-w-2xl text-base leading-8 text-[#827264]">
-  Découvrez nos chats et nos chiens à adopter, leurs photographies
-  et leurs histoires. Prenez le temps de faire connaissance avec
-  ces compagnons qui attendent une famille aimante.
+  Découvrez nos chats et nos chiens à adopter, recueillis dans différentes régions de France.
+  Consultez leurs photographies, découvrez leurs histoires et prenez le temps de faire connaissance avec ces compagnons qui attendent une famille aimante.
 </p>
       </section>
 
