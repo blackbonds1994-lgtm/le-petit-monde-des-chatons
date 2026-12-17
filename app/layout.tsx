@@ -18,12 +18,12 @@ export const metadata: Metadata = {
 
   title: "Adoption de Chats et de Chiens | Le Petit Monde des Chatons",
 
-description:
-  "Le Petit Monde des Chatons est une initiative dédiée à l'adoption de chats et de chiens recueillis dans différentes régions de France. Découvrez leurs photos, leurs histoires et contactez-nous pour toute demande d'adoption.",
-verification: {
-  google: "x57yr8xBwndmOC8HGnTT7VULI1q-IaymbGNmDBcHguo",
-},
+  description:
+    "Le Petit Monde des Chatons présente des chats et des chiens à adopter. Découvrez leurs photos, leurs histoires et les démarches d'adoption.",
 
+  verification: {
+    google: "x57yr8xBwndmOC8HGnTT7VULI1q-IaymbGNmDBcHguo",
+  },
   alternates: {
     canonical: "/",
   },
