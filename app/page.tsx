@@ -222,11 +222,16 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
           Nos animaux
         </a>
         <a href="#album-button" onClick={() => setShowMobileMenu(false)} className="transition hover:text-[#f4d9ae]">
-          Notre album
-        </a>
-        <a href="#adoption" onClick={() => setShowMobileMenu(false)} className="transition hover:text-[#f4d9ae]">
-          Adoption
-        </a>
+  Notre album
+</a>
+
+<a href="#adoption" onClick={() => setShowMobileMenu(false)} className="transition hover:text-[#f4d9ae]">
+  Adoption
+</a>
+
+<a href="/adoption-france" onClick={() => setShowMobileMenu(false)} className="transition hover:text-[#f4d9ae]">
+  Adoption en France
+</a>
       </nav>
     </div>
   )}
