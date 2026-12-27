@@ -27,6 +27,16 @@ const allAvailablePhotos = [
 ];
 
 const photoAltDescriptions: Record<string, string> = {
+  "1.jpg": "Chaton blanc au pelage long à adopter, tenu dans les mains – Le Petit Monde des Chatons",
+  "2.jpg": "Chaton gris et blanc à adopter, assis à l'intérieur – Le Petit Monde des Chatons",
+  "3.jpg": "Chaton blanc aux oreilles foncées à adopter – Le Petit Monde des Chatons",
+  "4.jpg": "Chaton au pelage clair à adopter, assis sur un canapé – Le Petit Monde des Chatons",
+  "5.jpg": "Chaton blanc et gris au pelage duveteux à adopter – Le Petit Monde des Chatons",
+  "6.jpg": "Chaton blanc à adopter, installé sur une couverture – Le Petit Monde des Chatons",
+  "7.jpg": "Chaton blanc et gris à adopter, photographié en portrait – Le Petit Monde des Chatons",
+  "8.jpg": "Chaton roux à adopter, assis sur un lit – Le Petit Monde des Chatons",
+  "9.jpg": "Chat roux au pelage épais à adopter – Le Petit Monde des Chatons",
+  "10.jpg": "Chaton tigré beige à adopter – Le Petit Monde des Chatons",
   "12.jpg": "Chaton tigré à adopter – Le Petit Monde des Chatons",
   "13.jpg": "Petit chien blanc à adopter dans un jardin – Le Petit Monde des Chatons",
   "14.jpg": "Chiot blanc à adopter – Le Petit Monde des Chatons",
@@ -233,13 +243,14 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
 
 
 <p className="mt-5 font-serif text-2xl italic text-[#f1d5ad] sm:text-3xl md:text-4xl">
-  Des chats et des chiens attendent leur famille.
+  Des chats, chatons, chiens et chiots attendent leur famille.
 </p>
 
 <p className="mt-8 max-w-xl text-base leading-8 text-white/90 md:text-lg">
-  Découvrez nos chats et nos chiens à adopter, recueillis dans différentes régions de France.
-  Apprenez à connaître nos compagnons et contactez-nous
-  pour obtenir des renseignements sur une adoption.
+  Découvrez nos chats et nos chiens à adopter, consultez leurs photos et leurs histoires.
+  Nous accompagnons les familles souhaitant adopter en France, en Belgique,
+  en Suisse romande, au Luxembourg et à Monaco.
+  Contactez-nous pour obtenir des renseignements sur les démarches d'adoption.
 </p>
           </div>
         </div>
