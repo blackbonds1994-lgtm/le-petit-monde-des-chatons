@@ -16,14 +16,15 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://lepetitmondedeschatschiens.com"),
 
-  title: "Adoption de Chats et de Chiens | Le Petit Monde des Chatons",
+  title: "Chats et Chiens à Adopter en France | Le Petit Monde des Chatons",
 
   description:
-    "Le Petit Monde des Chatons présente des chats et des chiens à adopter. Découvrez leurs photos, leurs histoires et les démarches d'adoption.",
+    "Découvrez nos chats, chatons, chiens et chiots à adopter, recueillis dans différentes régions de France. Consultez leurs photos et contactez-nous pour toute demande d'adoption.",
 
   verification: {
     google: "x57yr8xBwndmOC8HGnTT7VULI1q-IaymbGNmDBcHguo",
   },
+
   alternates: {
     canonical: "/",
   },
@@ -33,26 +34,24 @@ export const metadata: Metadata = {
     follow: true,
   },
 
-  
-openGraph: {
-  title: "Adoption de Chats et de Chiens | Le Petit Monde des Chatons",
-  description:
-    "Découvrez nos chats et nos chiens à adopter. Consultez leurs photos et contactez-nous pour obtenir des renseignements sur une adoption.",
-  url: "https://lepetitmondedeschatschiens.com",
-  siteName: "Le Petit Monde des Chatons",
-  locale: "fr_FR",
-  type: "website",
-},
+  openGraph: {
+    title: "Chats et Chiens à Adopter en France | Le Petit Monde des Chatons",
+    description:
+      "Découvrez nos chats, chatons, chiens et chiots à adopter en France. Consultez leurs photos et contactez-nous pour toute demande d'adoption.",
+    url: "https://lepetitmondedeschatschiens.com",
+    siteName: "Le Petit Monde des Chatons",
+    locale: "fr_FR",
+    type: "website",
+  },
 
-twitter: {
-  card: "summary_large_image",
-  title: "Adoption de Chats et de Chiens | Le Petit Monde des Chatons",
-  description:
-    "Découvrez nos chats et nos chiens à adopter et contactez-nous pour toute demande d'adoption.",
-},
-
+  twitter: {
+    card: "summary_large_image",
+    title: "Chats et Chiens à Adopter en France | Le Petit Monde des Chatons",
+    description:
+      "Découvrez nos chats, chatons, chiens et chiots à adopter en France. Consultez leurs photos et contactez-nous pour toute demande d'adoption.",
+  },
 };
-  
+
 const websiteJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -69,7 +68,9 @@ const websiteJsonLd = {
       },
       "knowsAbout": [
         "Adoption de chats",
+        "Adoption de chatons",
         "Adoption de chiens",
+        "Adoption de chiots",
         "Adoption responsable des animaux",
         "Animaux recueillis dans différentes régions de France"
       ]
@@ -81,17 +82,18 @@ const websiteJsonLd = {
       "url": "https://lepetitmondedeschatschiens.com/",
       "name": "Le Petit Monde des Chatons",
       "description":
-        "Un univers dédié à l'adoption de chats et de chiens.",
+        "Un univers dédié à l'adoption de chats, chatons, chiens et chiots.",
       "publisher": {
         "@id": "https://lepetitmondedeschatschiens.com/#organization"
       },
       "inLanguage": "fr-FR"
     },
+
     {
       "@type": "WebPage",
       "@id": "https://lepetitmondedeschatschiens.com/#webpage",
       "url": "https://lepetitmondedeschatschiens.com/",
-      "name": "Adoption de Chats et de Chiens | Le Petit Monde des Chatons",
+      "name": "Chats et Chiens à Adopter en France | Le Petit Monde des Chatons",
       "isPartOf": {
         "@id": "https://lepetitmondedeschatschiens.com/#website"
       },
@@ -110,14 +112,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-  <script
-    type="application/ld+json"
-    dangerouslySetInnerHTML={{
-      __html: JSON.stringify(websiteJsonLd),
-    }}
-  />
-  {children}
-</body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteJsonLd),
+          }}
+        />
+        {children}
+      </body>
     </html>
   );
 }
