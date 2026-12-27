@@ -182,8 +182,8 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
   Adoption
 </a>
 
-<a href="/adoption-france" className="hidden shrink-0 transition hover:text-[#f4d9ae] lg:inline-flex">
-  Adoption en France
+<a href="#adoption-pays" className="hidden shrink-0 transition hover:text-[#f4d9ae] lg:inline-flex">
+  Adoption par pays
 </a>
 
       <a
@@ -229,8 +229,8 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
   Adoption
 </a>
 
-<a href="/adoption-france" onClick={() => setShowMobileMenu(false)} className="transition hover:text-[#f4d9ae]">
-  Adoption en France
+<a href="#adoption-pays" onClick={() => setShowMobileMenu(false)} className="transition hover:text-[#f4d9ae]">
+  Adoption par pays
 </a>
       </nav>
     </div>
@@ -568,12 +568,56 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
   Échangez avec nous sur les besoins de l'animal et les étapes
   à prévoir pour préparer son arrivée dans votre foyer.
 </p>
-
-            </div>
+           </div>
           </div>
         </div>
       </section>
+      {/* ADOPTION PAR PAYS */}
+      <section id="adoption-pays" className="bg-[#faf7f1] px-6 py-20 md:py-24">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-12 text-center">
+            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-[#a27c5d]">
+              Nos destinations
+            </p>
+            <h2 className="font-serif text-3xl leading-tight text-[#514238] md:text-5xl">
+              Découvrez l'adoption par pays
+            </h2>
+            <p className="mx-auto mt-5 max-w-2xl leading-8 text-[#827264]">
+              Retrouvez nos informations dédiées aux familles en France et dans les pays francophones d'Europe.
+            </p>
+          </div>
 
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <a href="/adoption-france" className="group rounded-xl border border-[#e4d7c8] bg-white p-7 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+              <span className="text-4xl">🇫🇷</span>
+              <h3 className="mt-4 font-serif text-xl text-[#514238]">France</h3>
+              <p className="mt-2 text-sm leading-6 text-[#827264]">Découvrez nos animaux à adopter en France.</p>
+              <span className="mt-5 inline-block text-sm font-semibold text-[#98744a] group-hover:underline">Découvrir →</span>
+            </a>
+
+            <a href="/adoption-belgique" className="group rounded-xl border border-[#e4d7c8] bg-white p-7 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+              <span className="text-4xl">🇧🇪</span>
+              <h3 className="mt-4 font-serif text-xl text-[#514238]">Belgique</h3>
+              <p className="mt-2 text-sm leading-6 text-[#827264]">Découvrez nos animaux à adopter en Belgique.</p>
+              <span className="mt-5 inline-block text-sm font-semibold text-[#98744a] group-hover:underline">Découvrir →</span>
+            </a>
+
+            <a href="/adoption-suisse" className="group rounded-xl border border-[#e4d7c8] bg-white p-7 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+              <span className="text-4xl">🇨🇭</span>
+              <h3 className="mt-4 font-serif text-xl text-[#514238]">Suisse romande</h3>
+              <p className="mt-2 text-sm leading-6 text-[#827264]">Découvrez nos animaux à adopter en Suisse.</p>
+              <span className="mt-5 inline-block text-sm font-semibold text-[#98744a] group-hover:underline">Découvrir →</span>
+            </a>
+
+            <a href="/adoption-luxembourg" className="group rounded-xl border border-[#e4d7c8] bg-white p-7 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+              <span className="text-4xl">🇱🇺</span>
+              <h3 className="mt-4 font-serif text-xl text-[#514238]">Luxembourg</h3>
+              <p className="mt-2 text-sm leading-6 text-[#827264]">Découvrez nos animaux à adopter au Luxembourg.</p>
+              <span className="mt-5 inline-block text-sm font-semibold text-[#98744a] group-hover:underline">Découvrir →</span>
+            </a>
+          </div>
+        </div>
+      </section>
       {/* CONTACT */}
       <section id="contact" className="bg-[#eee6dc] px-6 py-24 text-center md:py-28">
         <div className="mx-auto max-w-3xl">
