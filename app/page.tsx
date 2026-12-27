@@ -179,8 +179,12 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
       </a>
 
       <a href="#adoption" className="hidden shrink-0 transition hover:text-[#f4d9ae] lg:inline-flex">
-        Adoption
-      </a>
+  Adoption
+</a>
+
+<a href="/adoption-france" className="hidden shrink-0 transition hover:text-[#f4d9ae] lg:inline-flex">
+  Adoption en France
+</a>
 
       <a
         href="#contact"
