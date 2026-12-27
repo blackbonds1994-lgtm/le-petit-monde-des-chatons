@@ -237,7 +237,7 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
                 <div className="overflow-hidden">
                   <img
                     src={`/images/${photo}`}
-                    alt={`Photographie de nos compagnons ${index + 1}`}
+                    alt={`Photo de la galerie de nos chats et chiens - Le Petit Monde des Chatons, photographie ${index + 1}`}
                     loading="lazy"
                     className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"
                   />
@@ -276,7 +276,7 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
                 <div className="overflow-hidden">
                   <img
                     src={`/images/${number}.jpg`}
-                    alt={`Photo d'un chat ou d'un chien – galerie d'adoption ${number}`}
+                    alt={`Photo de la galerie d'adoption de chats et de chiens - Le Petit Monde des Chatons, photographie ${number}`}
                     loading="lazy"
                     className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"
                   />
@@ -352,7 +352,7 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
                     <div className="overflow-hidden">
                       <img
                         src={`/images/${number}.jpg`}
-                        alt={`Photographie du pet numéro ${number}`}
+                        alt={`Photographie supplémentaire de la galerie de chats et de chiens - Le Petit Monde des Chatons, photo ${number}`}
                         loading="lazy"
                         className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"
                       />
