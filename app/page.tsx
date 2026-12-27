@@ -22,10 +22,90 @@ const allAvailablePhotos = [
   36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46,
   47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57,
   58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68,
-  69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79,
+  69, 70, 71, 72, 73, 74, 75, 76, 77, 78,
   80, 81, 82, 83, 85, 86, 87, 88, 89,
 ];
 
+const photoAltDescriptions: Record<string, string> = {
+  "12.jpg": "Chaton tigré à adopter – Le Petit Monde des Chatons",
+  "13.jpg": "Petit chien blanc à adopter dans un jardin – Le Petit Monde des Chatons",
+  "14.jpg": "Chiot blanc à adopter – Le Petit Monde des Chatons",
+  "15.jpg": "Chiot blanc au pelage doux à adopter – Le Petit Monde des Chatons",
+  "16.jpg": "Chiot au pelage beige à adopter – Le Petit Monde des Chatons",
+  "17.jpg": "Petit chien blanc à adopter en extérieur – Le Petit Monde des Chatons",
+  "18.jpg": "Chiot au pelage clair à adopter – Le Petit Monde des Chatons",
+  "19.jpg": "Chatte et ses chatons dans un panier – Le Petit Monde des Chatons",
+  "20.jpg": "Chatons installés ensemble dans un panier – Le Petit Monde des Chatons",
+  "21.jpg": "Groupe de chatons dans un panier – Le Petit Monde des Chatons",
+  "22.jpg": "Chatte accompagnée de ses chatons – Le Petit Monde des Chatons",
+  "23.jpg": "Chatte à poil long et ses chatons – Le Petit Monde des Chatons",
+  "25.jpg": "Chaton blanc à adopter sur un fauteuil en osier – Le Petit Monde des Chatons",
+  "26.jpg": "Chaton blanc à adopter photographié sur un fauteuil – Le Petit Monde des Chatons",
+  "27.jpg": "Petit chaton blanc à adopter – Le Petit Monde des Chatons",
+  "28.jpg": "Chaton blanc à adopter sur un fauteuil en osier – Le Petit Monde des Chatons",
+  "29.jpg": "Chaton gris à adopter en portrait – Le Petit Monde des Chatons",
+  "30.jpg": "Chat au pelage clair et au visage foncé – Le Petit Monde des Chatons",
+  "31.jpg": "Chat endormi à adopter – Le Petit Monde des Chatons",
+  "32.jpg": "Chat blanc installé sur un fauteuil en osier – Le Petit Monde des Chatons",
+  "33.jpg": "Groupe de chiots à adopter – Le Petit Monde des Chatons",
+  "34.jpg": "Chiots photographiés avec leur accompagnateur – Le Petit Monde des Chatons",
+  "35.jpg": "Plusieurs chiots réunis dans un enclos – Le Petit Monde des Chatons",
+  "36.jpg": "Chiot blanc et beige à adopter – Le Petit Monde des Chatons",
+  "37.jpg": "Chiot blanc à adopter photographié sur l'herbe – Le Petit Monde des Chatons",
+  "38.jpg": "Chiot en laisse à adopter – Le Petit Monde des Chatons",
+  "39.jpg": "Chat installé dans un espace protégé – Le Petit Monde des Chatons",
+  "40.jpg": "Chaton gris tenu délicatement dans les mains – Le Petit Monde des Chatons",
+  "41.jpg": "Chaton gris foncé à adopter en portrait – Le Petit Monde des Chatons",
+  "42.jpg": "Groupe de chatons réunis sur une couverture – Le Petit Monde des Chatons",
+  "43.jpg": "Deux chiots à adopter photographiés en extérieur – Le Petit Monde des Chatons",
+  "44.jpg": "Chiot tenu dans les bras – Le Petit Monde des Chatons",
+  "45.jpg": "Deux petits chiens présentés ensemble – Le Petit Monde des Chatons",
+  "46.jpg": "Chiot au pelage clair tenu dans les mains – Le Petit Monde des Chatons",
+  "47.jpg": "Chiot marron à adopter tenu dans les mains – Le Petit Monde des Chatons",
+  "48.jpg": "Deux chiots au pelage beige – Le Petit Monde des Chatons",
+  "49.jpg": "Petit chiot tenu délicatement dans une main – Le Petit Monde des Chatons",
+  "50.jpg": "Plusieurs chiens réunis dans un enclos – Le Petit Monde des Chatons",
+  "51.jpg": "Chiot blanc à adopter tenu dans les mains – Le Petit Monde des Chatons",
+  "52.jpg": "Chiot noir et blanc à adopter – Le Petit Monde des Chatons",
+  "53.jpg": "Deux chiens photographiés sur l'herbe – Le Petit Monde des Chatons",
+  "54.jpg": "Deux chiens au pelage tacheté – Le Petit Monde des Chatons",
+  "55.jpg": "Chien blanc avec des taches foncées – Le Petit Monde des Chatons",
+  "56.jpg": "Petit chiot noir et marron à adopter – Le Petit Monde des Chatons",
+  "57.jpg": "Petit chien blanc et duveteux à adopter – Le Petit Monde des Chatons",
+  "58.jpg": "Petit chien roux photographié dans une voiture – Le Petit Monde des Chatons",
+  "59.jpg": "Petit chien blanc et crème photographié en extérieur – Le Petit Monde des Chatons",
+  "60.jpg": "Chien beige au pelage bouclé – Le Petit Monde des Chatons",
+  "61.jpg": "Chien photographié aux côtés de son accompagnateur – Le Petit Monde des Chatons",
+  "62.jpg": "Petit chien marron et blanc sur un fauteuil en osier – Le Petit Monde des Chatons",
+  "63.jpg": "Chiot noir et blanc à adopter – Le Petit Monde des Chatons",
+  "64.jpg": "Chaton gris à adopter – Le Petit Monde des Chatons",
+  "65.jpg": "Chiot beige au pelage bouclé – Le Petit Monde des Chatons",
+  "66.jpg": "Chien blanc au pelage duveteux en extérieur – Le Petit Monde des Chatons",
+  "67.jpg": "Petit chien blanc avec un harnais bleu – Le Petit Monde des Chatons",
+  "68.jpg": "Groupe de chats et de chiens – Le Petit Monde des Chatons",
+  "69.jpg": "Petit chien blanc tenu dans les bras – Le Petit Monde des Chatons",
+  "70.jpg": "Chat noir à adopter – Le Petit Monde des Chatons",
+  "71.jpg": "Chat gris photographié en extérieur – Le Petit Monde des Chatons",
+  "72.jpg": "Chat blanc et gris photographié en intérieur – Le Petit Monde des Chatons",
+  "73.jpg": "Groupe de chatons réunis dans un espace protégé – Le Petit Monde des Chatons",
+  "74.jpg": "Chat tigré assis près d'un grillage – Le Petit Monde des Chatons",
+  "75.jpg": "Chaton gris sur une couverture colorée – Le Petit Monde des Chatons",
+  "76.jpg": "Chaton installé sur une couverture bleue – Le Petit Monde des Chatons",
+  "77.jpg": "Chat gris allongé sur le dos – Le Petit Monde des Chatons",
+  "78.jpg": "Chat tigré gris à adopter – Le Petit Monde des Chatons",
+  "80.jpg": "Chat à poil long à adopter – Le Petit Monde des Chatons",
+  "81.jpg": "Chien marron à adopter – Le Petit Monde des Chatons",
+  "82.jpg": "Chien noir et blanc photographié en extérieur – Le Petit Monde des Chatons",
+  "83.jpg": "Petit chien roux au pelage duveteux – Le Petit Monde des Chatons",
+  "85.jpg": "Chien noir et marron à adopter – Le Petit Monde des Chatons",
+  "86.jpg": "Chaton au pelage clair tenu dans les mains – Le Petit Monde des Chatons",
+  "87.jpg": "Chat tigré roux et blanc endormi – Le Petit Monde des Chatons",
+  "88.jpg": "Chat noir et blanc au pelage épais – Le Petit Monde des Chatons",
+  "89.jpg": "Chiot noir à adopter photographié en portrait – Le Petit Monde des Chatons",
+
+  "photo_2026-12-08_08-49-09.jpg": "Chaton tenu délicatement dans les mains – Le Petit Monde des Chatons",
+  "photo_2026-12-08_08-48-21.jpg": "Chat photographié dans les bras en extérieur – Le Petit Monde des Chatons"
+};
 const albumPhotos = allAvailablePhotos.filter(
   (number) => !galleryPhotos.includes(number)
 );
@@ -237,7 +317,7 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
                 <div className="overflow-hidden">
                   <img
                     src={`/images/${photo}`}
-                    alt={`Photo de la galerie de nos chats et chiens - Le Petit Monde des Chatons, photographie ${index + 1}`}
+                    alt={photoAltDescriptions[photo] || "Photographie d'un animal présenté par Le Petit Monde des Chatons"}
                     loading="lazy"
                     className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"
                   />
@@ -274,13 +354,13 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
                 className="group overflow-hidden bg-[#faf7f1] shadow-md transition duration-500 hover:-translate-y-1 hover:shadow-xl"
               >
                 <div className="overflow-hidden">
-                  <img
-                    src={`/images/${number}.jpg`}
-                    alt={`Photo de la galerie d'adoption de chats et de chiens - Le Petit Monde des Chatons, photographie ${number}`}
-                    loading="lazy"
-                    className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"
-                  />
-                </div>
+  <img
+    src={`/images/${number}.jpg`}
+    alt={photoAltDescriptions[`${number}.jpg`] || "Chat ou chien présenté à l'adoption par Le Petit Monde des Chatons"}
+    loading="lazy"
+    className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"
+  />
+</div>
 
                 <div className="px-5 py-5 text-center">
                   <p className="mb-4 font-serif text-lg text-[#514238]">
@@ -352,7 +432,7 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
                     <div className="overflow-hidden">
                       <img
                         src={`/images/${number}.jpg`}
-                        alt={`Photographie supplémentaire de la galerie de chats et de chiens - Le Petit Monde des Chatons, photo ${number}`}
+                        alt={photoAltDescriptions[`${number}.jpg`] || "Chat ou chien présenté à l'adoption par Le Petit Monde des Chatons"}
                         loading="lazy"
                         className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"
                       />
