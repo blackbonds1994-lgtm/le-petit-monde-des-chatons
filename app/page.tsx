@@ -670,7 +670,12 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
         </p>
 
         <div className="mx-auto my-7 h-px w-16 bg-[#8c715b]" />
-
+<div className="mx-auto mb-7 flex max-w-3xl flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-[#f5eadd]">
+  <a href="/adoption-france" className="transition hover:text-[#f4d9ae]">France</a>
+  <a href="/adoption-belgique" className="transition hover:text-[#f4d9ae]">Belgique</a>
+  <a href="/adoption-suisse" className="transition hover:text-[#f4d9ae]">Suisse romande</a>
+  <a href="/adoption-luxembourg" className="transition hover:text-[#f4d9ae]">Luxembourg</a>
+</div>
         <p className="text-xs text-[#c5ad98]">
           © 2026 Le Petit Monde des Chatons. Tous droits réservés.
         </p>
