@@ -299,8 +299,10 @@ const [showMobileMenu, setShowMobileMenu] = useState(false);
         </h2>
 
         <p className="mx-auto mt-7 max-w-2xl text-base leading-8 text-[#827264]">
-  Découvrez nos chats et nos chiens à adopter, recueillis dans différentes régions de France.
-  Consultez leurs photographies, découvrez leurs histoires et prenez le temps de faire connaissance avec ces compagnons qui attendent une famille aimante.
+  Découvrez nos chats et nos chiens à adopter. Consultez leurs photographies,
+  découvrez leurs histoires et prenez le temps de faire connaissance avec ces
+  compagnons qui attendent une famille aimante, en France et dans les pays
+  francophones d'Europe.
 </p>
       </section>
 

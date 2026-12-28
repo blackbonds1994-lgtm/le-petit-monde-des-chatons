@@ -16,10 +16,10 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://lepetitmondedeschatschiens.com"),
 
-  title: "Chats et Chiens à Adopter en France | Le Petit Monde des Chatons",
+  title: "Chats et Chiens à Adopter | France et Europe Francophone",
 
   description:
-    "Découvrez nos chats, chatons, chiens et chiots à adopter, recueillis dans différentes régions de France. Consultez leurs photos et contactez-nous pour toute demande d'adoption.",
+    "Découvrez nos chats, chatons, chiens et chiots à adopter en France et dans les pays francophones d'Europe. Consultez leurs photos et contactez-nous pour toute demande d'adoption.",
 
   verification: {
     google: "x57yr8xBwndmOC8HGnTT7VULI1q-IaymbGNmDBcHguo",
@@ -35,9 +35,9 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Chats et Chiens à Adopter en France | Le Petit Monde des Chatons",
+    title: "Chats et Chiens à Adopter | France et Europe Francophone",
     description:
-      "Découvrez nos chats, chatons, chiens et chiots à adopter en France. Consultez leurs photos et contactez-nous pour toute demande d'adoption.",
+      "Découvrez nos chats, chatons, chiens et chiots à adopter en France et dans les pays francophones d'Europe. Consultez leurs photos et contactez-nous.",
     url: "https://lepetitmondedeschatschiens.com",
     siteName: "Le Petit Monde des Chatons",
     locale: "fr_FR",
@@ -46,9 +46,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Chats et Chiens à Adopter en France | Le Petit Monde des Chatons",
+    title: "Chats et Chiens à Adopter | France et Europe Francophone",
     description:
-      "Découvrez nos chats, chatons, chiens et chiots à adopter en France. Consultez leurs photos et contactez-nous pour toute demande d'adoption.",
+      "Découvrez nos chats, chatons, chiens et chiots à adopter en France et dans les pays francophones d'Europe.",
   },
 };
 
@@ -61,18 +61,36 @@ const websiteJsonLd = {
       "name": "Le Petit Monde des Chatons",
       "url": "https://lepetitmondedeschatschiens.com/",
       "description":
-        "Une initiative française dédiée à l'adoption responsable de chats et de chiens recueillis dans différentes régions de France. Elle met en relation les animaux et leurs futures familles.",
-      "areaServed": {
-        "@type": "Country",
-        "name": "France"
-      },
+        "Une initiative dédiée à l'adoption responsable de chats et de chiens. Elle met en relation les animaux et leurs futures familles en France et dans les pays francophones d'Europe.",
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "France"
+        },
+        {
+          "@type": "Country",
+          "name": "Belgium"
+        },
+        {
+          "@type": "Country",
+          "name": "Switzerland"
+        },
+        {
+          "@type": "Country",
+          "name": "Luxembourg"
+        },
+        {
+          "@type": "Country",
+          "name": "Monaco"
+        }
+      ],
       "knowsAbout": [
         "Adoption de chats",
         "Adoption de chatons",
         "Adoption de chiens",
         "Adoption de chiots",
         "Adoption responsable des animaux",
-        "Animaux recueillis dans différentes régions de France"
+        "Adoption en France et dans les pays francophones d'Europe"
       ]
     },
 
@@ -93,7 +111,7 @@ const websiteJsonLd = {
       "@type": "WebPage",
       "@id": "https://lepetitmondedeschatschiens.com/#webpage",
       "url": "https://lepetitmondedeschatschiens.com/",
-      "name": "Chats et Chiens à Adopter en France | Le Petit Monde des Chatons",
+      "name": "Chats et Chiens à Adopter | France et Europe Francophone",
       "isPartOf": {
         "@id": "https://lepetitmondedeschatschiens.com/#website"
       },
