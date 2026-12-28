@@ -267,5 +267,23 @@
     <image:image>
       <image:loc>https://lepetitmondedeschatschiens.com/images/cover%20pic%201.jpg</image:loc>
     </image:image>
+  
+  </url>
+  <url>
+    <loc>https://lepetitmondedeschatschiens.com/adoption-france</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://lepetitmondedeschatschiens.com/adoption-belgique</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://lepetitmondedeschatschiens.com/adoption-suisse</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://lepetitmondedeschatschiens.com/adoption-luxembourg</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>
+
